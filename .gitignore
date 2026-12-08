@@ -1,0 +1,6 @@
+.venv/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+HW01 brief.pdf
